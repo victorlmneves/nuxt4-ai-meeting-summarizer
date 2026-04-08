@@ -21,7 +21,7 @@
         "@anthropic-ai/sdk": "^0.27.0",
         "@google/generative-ai": "^0.21.0",
         "@libsql/client": "^0.17.0",
-        "drizzle-orm": "^0.45.1",
+        "drizzle-orm": "^0.45.2",
         "mammoth": "^1.7.2",
         "nuxt": "^4.0.0",
         "nuxt-auth-utils": "^0.5.29",
