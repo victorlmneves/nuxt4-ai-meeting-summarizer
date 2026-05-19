@@ -23,7 +23,7 @@
         "@libsql/client": "^0.17.0",
         "drizzle-orm": "^0.45.1",
         "mammoth": "^1.7.2",
-        "nuxt": "^4.0.0",
+        "nuxt": "^4.4.6",
         "nuxt-auth-utils": "^0.5.29",
         "openai": "^4.67.0"
     },
